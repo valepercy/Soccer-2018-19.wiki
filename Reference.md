@@ -10,7 +10,7 @@ Modulo IMU integrato nel robot per rilevare spostamenti e rotazioni all'interno 
 * [Guida Adafruit](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/overview)
 * [Datasheet](https://cdn-shop.adafruit.com/datasheets/BST_BNO055_DS000_12.pdf)
 
-## Bluetooth HC05
+## Bluetooth HC-05
 Modulo Bluetooth implementato sui robot, per consentirne la comunicazione
 * [Overview modulo](https://components101.com/wireless/hc-05-bluetooth-module)
 * [Libreria di riferimento](https://github.com/jdunmire/HC05) prodotta da **jdunmire**
